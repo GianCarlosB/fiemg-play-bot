@@ -1,4 +1,4 @@
-# FIEMGPlayBot — auto-liker para o feed do FIEMG Play (Cluube)
+# fiemg-play-bot
 
 Bot em **C# / .NET Framework 4.x** que autentica no FIEMG Play e reage ("Amei") aos
 posts **ainda não avaliados** do feed, com scroll, espaçamento de requisições e
